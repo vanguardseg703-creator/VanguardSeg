@@ -1,0 +1,145 @@
+.nav-bar{
+    height: 120px;
+    font-size: 15px;
+}
+.navbar-container{
+    flex-direction: column;
+    padding: 20px 0;
+
+}
+
+.menu-icon {
+    display: block;
+    float: right;
+    color: white;
+    margin-left: 270px;
+    margin-top: 3px;
+  }
+
+  .ulnav {
+    list-style:none;
+    flex-direction: column;
+    background-color: #1D0061;
+    position: absolute;
+    top: 80px;
+    width: 50%;
+    padding: 15px;  
+    border-radius: 8px;
+    z-index: 1;
+    align-items: center;
+    padding: 0;
+    opacity: 0;
+    transform: translateY(-10px);
+    pointer-events: none;
+    transition: all 0.3s ease;
+    z-index: 1;
+  }
+
+  .ulnav.show {
+    opacity: 1;
+    transform: translateY(0);
+    padding: 15px;
+    pointer-events: auto;
+  }
+
+  .ulnav a::after{
+  background: none repeat scroll 0 0  transparent;
+  bottom: 0;
+  content: "";
+  display: block;
+  height: 2px;
+  left: 50%;
+  position: absolute;
+  background: #fff;
+  transition: width 0.3s ease 0s,left 0.3s ease 0s;
+  width: 0;
+
+}
+.ulnav a:hover:after{
+  width: 100%;
+  left: 0;
+}
+.ulnav a{
+    width: 100%;
+}
+
+.logo{
+    width: 80px;
+    height: 80px;
+    position: absolute;
+    margin-left: -300px;
+    margin-top: -13px;
+}
+
+.nome-logo{
+    margin-left: -5px;
+    top: 25px;
+}
+
+.showcase{
+    text-align: center;
+    margin-top: 60px;
+    height: 10vh;
+}
+
+.segurança{
+    font-size: 20px;
+}
+
+.proteger{
+    width: 59%;
+    height: 110%;
+    top: -60px;
+    padding: 50px 0 0 15px;
+    
+}
+
+.parte-baixo .proteger h1{
+    font-size: 15px; 
+    margin-top: 180px;
+}
+
+
+.parte-baixo .proteger a button{
+    width: 67px;
+    height: 27px;
+    font-size: 10px;
+    margin-top: 240px;
+}
+
+.imgproteger{
+    width: 107%;
+    height: 150px;
+    margin-top: 10px; 
+
+
+}
+
+.parte-baixo{
+    width: 100%;
+    height: 300px;
+    margin-top: 100px;
+}
+
+.parte-baixo .proteger .segbasica{
+    width: 90px;
+    height: 40px;
+    margin-top: -40px; 
+    margin-left: -7px; 
+}
+
+.parte-baixo .proteger h2{
+    font-size: 6px;  
+}
+
+.parte-baixo .proteger p{
+    font-size: 12px;
+    margin-top: 200px;
+    font-weight: 100;
+    width: 200px;
+
+}
+
+footer{
+    font-size: 10px;
+}

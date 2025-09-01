@@ -1,0 +1,285 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+body{
+    background-color: #1E0173;
+    font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+a{
+    text-decoration: none;
+}
+.nav-bar{
+    width: 100%;
+    height: 120px;
+   
+}
+.navbar-container{
+    width: 80%;
+    height: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ulnav {
+    display: flex;
+    list-style: none;
+    text-transform: uppercase;
+    }
+
+.ulnav li{
+    display: flex;
+    color: white;
+    transition: 0.3s;
+    height: 20px;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+
+}
+
+.ulnav a{
+    text-decoration: none;
+    width: 150px;
+    display: inline-block;
+    position: relative;
+    padding: 5px;
+    
+}
+
+.ulnav a::after{
+  background: none repeat scroll 0 0  transparent;
+  bottom: 0;
+  content: "";
+  display: block;
+  height: 2px;
+  left: 50%;
+  position: absolute;
+  background: #fff;
+  transition: width 0.3s ease 0s,left 0.3s ease 0s;
+  width: 0;
+}
+.ulnav a:hover:after{
+  width: 100%;
+  left: 0;
+}
+
+.logo{
+    max-width: 110px;
+    width: 110px;
+    height: 110px;
+    margin-top: 15px;
+    margin-left: 50px;
+}
+.nome-logo{
+    color: white;
+    margin-left: 170px;
+    font-size: 25px;
+    font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    position: absolute;
+}
+
+.showcase{
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #eee;
+    z-index: 0;
+    flex-direction: column;
+}
+
+
+.fundo-raio{
+    width:100%;
+    position: absolute;
+    z-index: 1;
+}
+
+.segurança{
+    color: white;
+    font-size: 60px;
+    text-shadow:  21px 4px 68px rgb(255, 255, 255);
+    font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 2px;
+    z-index: 2;
+    margin-top: 8vh;
+}
+
+.Subtitulo-segurança {
+    color: white;
+    font-size: 12px;
+    font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 2px;
+    z-index: 2;
+    text-align: center
+    ;
+}
+
+.Iniciar {
+    display: flex;
+    width: 250px;
+    height: 65px;
+    background-color: #025BE6;
+    position: relative;
+    top: 10%;
+    z-index: 2;
+    text-align: center;
+    font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 1px 1px 40px 1px #fff
+    
+}
+
+
+.Seção-Escolha {
+    display: flex;
+    width: 100%;
+    height: auto;
+    background-color: transparent;
+    margin-top: 10vh;
+    text-align: center;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.Titulo-Seção{
+    color: #ffffff;
+
+}
+
+.Facil {
+    display: flex;
+    width: 40%;
+    height: 270px;
+    background-color: #025BE6;
+    border: 2px solid #fff;
+    border-radius: 10px;
+    margin: 30px;
+    opacity: 90%;
+    justify-content: center;
+    color: #fff;
+    font-size: 12px;
+    flex-direction: column;
+ 
+
+
+
+
+}
+
+.Medio {
+    display: flex;
+    width: 40%;
+    height: 270px;
+    background-color: #025BE6;
+    border-radius: 10px;
+    border: 2px solid #fff;
+    margin: 30px;
+    opacity: 90%;
+    font-size: 12px;
+    justify-content: center;
+    color: #fff;
+    gap: 2vh;
+    flex-direction: column;
+}
+
+.Seção-perguntas{
+    display: flex;
+    height: auto;
+    width: 100%;
+    background-color: transparent;
+    align-items: center;
+    color: #eee;
+    flex-direction: column;
+    margin-top: 10vh;
+    gap: 2vh;
+ 
+}
+
+.Errada1 {
+    display: flex;
+    width: 85vh;
+    height: 50px;
+    background-color: transparent;
+    border: 2px solid #fff;
+    margin-top: 5vh;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.Errada2 {
+    display: flex;
+    width: 85vh;
+    height: 50px;
+    background-color: transparent;
+    border: 2px solid #fff;
+    border-radius: 10px;    
+    align-items: center;
+    justify-content: center; 
+}
+
+.Correta {
+    display: flex;
+    width: 85vh;
+    height: 50px;
+    background-color: transparent;
+    border: 2px solid #fff;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+
+}
+.Errada3 {
+    display: flex;
+    width: 85vh;
+    height: 50px;
+    background-color: transparent;
+    border: 2px solid #fff;
+    border-radius: 10px;    
+    align-items: center;
+    justify-content: center;
+}
+
+.Tentar-Novamente{
+    display: flex;
+    width: 460%;
+    height: 50px;
+    background-color: transparent;
+    border: 2px solid #fff;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+    right: 300px;
+    position: relative;
+}
+
+.Voltar-Dificuldade{
+    display: flex;
+    width: 50%;
+    height: 50px;
+    background-color: transparent;
+    border: 2px solid #fff;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+}

@@ -1,0 +1,135 @@
+.nav-bar{
+    height: 120px;
+    font-size: 15px;
+}
+.navbar-container{
+    flex-direction: column;
+    padding: 20px 0;
+}
+
+.menu-icon {
+    display: block;
+    float: right;
+    color: white;
+    margin-left: 270px;
+    margin-top: 3px;
+  }
+
+  .ulnav {
+    list-style:none;
+    flex-direction: column;
+    background-color: #1D0061;
+    position: absolute;
+    top: 80px;
+    width: 50%;
+    padding: 15px;  
+    border-radius: 8px;
+    z-index: 1;
+    align-items: center;
+    padding: 0;
+    opacity: 0;
+    transform: translateY(-10px);
+    pointer-events: none;
+    transition: all 0.3s ease;
+    z-index: 1;
+  }
+
+  .ulnav.show {
+    opacity: 1;
+    transform: translateY(0);
+    padding: 15px;
+    pointer-events: auto;
+  }
+
+  .ulnav a::after{
+  background: none repeat scroll 0 0  transparent;
+  bottom: 0;
+  content: "";
+  display: block;
+  height: 2px;
+  left: 50%;
+  position: absolute;
+  background: #fff;
+  transition: width 0.3s ease 0s,left 0.3s ease 0s;
+  width: 0;
+
+}
+.ulnav a:hover:after{
+  width: 100%;
+  left: 0;
+}
+.ulnav a{
+    width: 100%;
+}
+
+.logo{
+    width: 80px;
+    height: 80px;
+    position: absolute;
+    margin-left: -300px;
+    margin-top: -13px;
+}
+
+.nome-logo{
+    margin-left: -5px;
+    top: 25px;
+}
+
+.showcase{
+    text-align: center;
+    margin-top: 60px;
+}
+
+.segurança{
+    font-size: 30px;
+}
+
+.proteger{
+    width: 40%;
+    height: 85%;
+    top: -60px;
+    padding: 50px 0 0 15px;
+}
+
+.parte-baixo .proteger h1{
+    font-size: 13px;
+    
+    
+}
+
+.parte-baixo .proteger a button{
+    width: 67px;
+    height: 27px;
+    font-size: 13px;
+    margin-top: 80px;
+}
+
+.imgproteger{
+    width: 50%;
+    height: 187px;
+    margin-top: -55px;
+
+}
+
+.parte-baixo{
+    width: 100%;
+    height: 215px;
+}
+
+.parte-baixo .proteger .segbasica{
+    width: 120px;
+    height: 40px;
+    margin-top: -40px;
+}
+
+.parte-baixo .proteger h2{
+    font-size: 10px;  
+}
+
+.parte-baixo .proteger  p{
+    font-size: 10px;
+    margin-top: 40px;
+    margin-left: 180;
+    width: 160px;
+
+}

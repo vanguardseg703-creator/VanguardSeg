@@ -1,0 +1,296 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+body{
+        background-image: linear-gradient(to bottom,#0A0065,#341C7B );
+    font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+a{
+    text-decoration: none;
+}
+.nav-bar{
+    width: 100%;
+    height: 120px;
+   
+}
+.navbar-container{
+    width: 80%;
+    height: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ulnav {
+    display: flex;
+    list-style: none;
+    text-transform: uppercase;
+    }
+
+.ulnav li{
+    display: flex;
+    color: white;
+    transition: 0.3s;
+    height: 20px;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+
+}
+
+.ulnav a{
+    text-decoration: none;
+    width: 150px;
+    display: inline-block;
+    position: relative;
+    padding: 5px;
+    
+}
+
+.ulnav a::after{
+  background: none repeat scroll 0 0  transparent;
+  bottom: 0;
+  content: "";
+  display: block;
+  height: 2px;
+  left: 50%;
+  position: absolute;
+  background: #fff;
+  transition: width 0.3s ease 0s,left 0.3s ease 0s;
+  width: 0;
+}
+.ulnav a:hover:after{
+  width: 100%;
+  left: 0;
+}
+
+.logo{
+    max-width: 110px;
+    width: 110px;
+    height: 110px;
+    margin-top: 15px;
+    margin-left: 50px;
+}
+.nome-logo{
+    color: white;
+    margin-left: 170px;
+    font-size: 25px;
+    font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    position: absolute;
+}
+
+.showcase{
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #eee;
+    z-index: 0;
+}
+
+
+.primeiropasso{
+     width: 900px;
+    height: 500px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+    z-index: 2;
+    box-shadow: 0px 0px 37.8px #2D22A1;
+    border-radius: 70px 100px 70px 100px ;
+    margin-top: -270px;
+}
+
+.slides{
+    width: 300%;
+    height: 82%;
+    transition: transform 0.6s ease-in-out;
+
+}
+
+.slide1{
+    width: 100%;        
+  color: white;
+  flex-shrink: 0;
+  position: absolute;
+}
+.slide1 .caixa{    
+    background: #62BEE4;
+    background: linear-gradient(269deg, rgba(98, 190, 228, 1) 0%, rgba(17, 0, 93, 1) 51%);
+             border-radius: 20px 109px 70px 20px ;
+     height: 500px; 
+
+}
+.slide1 .caixa img{
+    position: absolute;
+    right: 0;
+    height: 500px ;
+
+
+    
+}
+.slide1 .caixa h1{
+    color: white;
+     font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 2px;
+    font-size: 30px;
+    position: absolute;
+    left: 70px;
+    top:100px;
+}
+
+.slide1 .caixa h2{
+    color: white;
+     font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    position: absolute;
+    letter-spacing: 2px;
+    left: 60px;
+    width: 370px;
+    top:200px;
+    text-align: left;
+}
+
+.slide2{
+    width: 100%;     
+    position: absolute;   
+    left: 900px;
+
+}
+
+.slide2 .caixa2{    
+    background: #62BEE4;
+    background: linear-gradient(269deg, rgba(98, 190, 228, 1) 0%, rgba(17, 0, 93, 1) 51%);
+     height: 500px; 
+     box-shadow: 4px 1px 4px 4px #1D1D72;   
+     border-radius: 0 109px 70px 0 ;
+}
+.slide2 .caixa2 img{
+    position: absolute;
+    right: 0;
+    height: 500px ;
+
+
+    
+}
+.slide2 .caixa2 h1{
+    color: white;
+     font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 2px;
+    font-size: 30px;
+    position: absolute;
+    left: 70px;
+    top:100px;
+}
+
+.slide2 .caixa2 h2{
+    color: white;
+     font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    position: absolute;
+    letter-spacing: 2px;
+    left: 60px;
+    width: 370px;
+    top:200px;
+    text-align: left;
+}
+
+.slide3{
+    width: 100%;     
+    position: absolute;   
+    left: 1800px;
+
+}
+
+.slide3 .caixa3{    
+    background: #62BEE4;
+    background: linear-gradient(269deg, rgba(98, 190, 228, 1) 0%, rgba(17, 0, 93, 1) 51%);
+     height: 500px; 
+     box-shadow: 4px 1px 4px 4px #1D1D72;   
+     border-radius: 0 109px 70px 0 ;
+}
+.slide3 .caixa3 img{
+    position: absolute;
+    right: 0;
+    height: 500px ;
+
+
+    
+}
+.slide3 .caixa3 h1{
+    color: white;
+     font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 2px;
+    font-size: 30px;
+    position: absolute;
+    left: 70px;
+    top:100px;
+}
+
+.slide3 .caixa3 h2{
+    color: white;
+     font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    position: absolute;
+    letter-spacing: 2px;
+    left: 60px;
+    width: 370px;
+    top:200px;
+    text-align: left;
+}
+
+
+
+
+
+
+.navigation {
+  position: absolute;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.bar {
+  width: 15px;
+  height: 15px;
+  border: 2px solid #fff;
+  margin: 0 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.bar.active,
+.bar:hover {
+  background: #fff;
+}
+
+footer{
+    color: #eee;
+    padding: 30px;
+    text-align: center;
+    margin-top: 100px;
+}

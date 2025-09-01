@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VANGUARD SEG</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/cyberquiz.css">
+    <link rel="stylesheet" media="screen and (min-width:768px) and (max-width:1120px)" href="responsivos/home1.css">
+    <link rel="stylesheet" media="screen and (min-width:450px) and (max-width:767px)" href="responsivos/home2.css">
+    <link rel="stylesheet" media="screen and (min-width:314px) and (max-width:449px)" href="responsivos/home3.css">
+</head>
+<body>
+
+    <div class="particles" id="particles"></div>
+    
+
+<nav class="nav-bar">
+
+    <div class="navbar-container">
+        <div class="menu-icon" id="menu-icon">&#9776;</div>
+        <img src="/imagens/Frame_6-removebg-preview.png" alt="logo" class="logo">
+         <p class="nome-logo">VanguardaSeg</p>
+        <ul class="ulnav" id="ulnav">
+        <a href="index.html" ><li>Home</li></a>
+        <a href="protecao.html"><li >Proteção</li></a>
+        <a href="CyberQuiz.html"><li >CyberQuiz</li></a>
+        </ul></div>
+        
+    </div>
+</nav>
+    
+    <div class="container">
+        <div class="main-content">
+            <h1 class="game-title">CYBERQUIZ</h1>
+            <p class="game-subtitle">Teste seus conhecimentos em segurança cibernética</p>
+            
+            <div class="menu-card">
+                <div class="menu-options">
+                    <button class="menu-btn btn-play" onclick="window.location.href='dificuldadefacil.html'">
+                        <i class="fas fa-play"></i> Iniciar Quiz
+                    </button> 
+                    <button class="menu-btn" onclick="window.location.href='CyberTutorial.html'">
+                        <i class="fas fa-question-circle"></i> Como Jogar
+                    </button>
+                </div>
+            </div>
+            
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-virus"></i>
+                    </div>
+                    <h3 class="feature-title">Segurança Básica</h3>
+                    <p class="feature-desc">Teste seus conhecimentos sobre proteção online</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3 class="feature-title">Senhas Seguras</h3>
+                    <p class="feature-desc">Aprenda a criar e gerenciar senhas fortes</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <h3 class="feature-title">Navegadores</h3>
+                    <p class="feature-desc">Descubra os melhores navegadores para segurança</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>Copyright 2025 - Todos os Direitos Reservados</p>
+            <p>Feito por Italo, Caio, Guilherme, Cauã, Wendel</p>
+        </div>
+    </footer>
+
+    <script>
+        // Script do menu mobile (igual ao da index)
+        const menuIcon = document.getElementById("menu-icon");
+        const navLinks = document.getElementById("ulnav");
+
+        menuIcon.addEventListener("click", () => {
+            navLinks.classList.toggle("show");
+        });
+        
+        // Destacar link ativo
+        const currentPage = window.location.pathname.split('/').pop();
+        document.querySelectorAll('.ulnav a').forEach(link => {
+            if (link.getAttribute('href') === currentPage) {
+                link.querySelector('li').classList.add('active');
+            }
+        });
+        
+        // Criar efeito de partículas
+        function createParticles() {
+            const particlesContainer = document.getElementById('particles');
+            const numberOfParticles = 50;
+            
+            for (let i = 0; i < numberOfParticles; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('particle');
+                
+                // Posição aleatória
+                const posX = Math.random() * 100;
+                const posY = Math.random() * 100;
+                particle.style.left = `${posX}vw`;
+                particle.style.top = `${posY}vh`;
+                
+                // Tamanho aleatório
+                const size = Math.random() * 3 + 1;
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                
+                // Duração aleatória da animação
+                const duration = Math.random() * 20 + 10;
+                particle.style.animationDuration = `${duration}s`;
+                
+                // Atraso aleatório
+                const delay = Math.random() * 5;
+                particle.style.animationDelay = `${delay}s`;
+                
+                particlesContainer.appendChild(particle);
+            }
+        }
+        
+        // Iniciar efeitos quando a página carregar
+        window.addEventListener('load', function() {
+            createParticles();
+        });
+    </script>
+</body>
+</html>

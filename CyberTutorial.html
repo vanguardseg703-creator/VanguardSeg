@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VANGUARD SEG</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/cybertutorial.css">
+    <link rel="stylesheet" media="screen and (min-width:768px) and (max-width:1120px)" href="responsivos/home1.css">
+    <link rel="stylesheet" media="screen and (min-width:450px) and (max-width:767px)" href="responsivos/home2.css">
+    <link rel="stylesheet" media="screen and (min-width:314px) and (max-width:449px)" href="responsivos/home3.css">
+</head>
+<body>
+    <!-- Menu igual ao da index.html -->
+    <nav class="nav-bar">
+        <div class="navbar-container">
+            <div class="menu-icon" id="menu-icon">&#9776;</div>
+            <img src="/imagens/Frame_6-removebg-preview.png" alt="logo" class="logo">
+            <p class="nome-logo">VanguardaSeg</p>
+            <ul class="ulnav" id="ulnav">
+                <a href="index.html"><li>Home</li></a>
+                <a href="protecao.html"><li>Proteção</li></a>
+                <a href="CyberQuiz.html"><li>CyberQuiz</li></a>
+                <a href="como-jogar.html"><li class="active">Tutorial</li></a>
+            </ul>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <div class="main-content">
+            <h1 class="page-title">COMO JOGAR</h1>
+            <p class="page-subtitle">Aprenda a aproveitar ao máximo o CyberQuiz</p>
+            
+            <div class="instructions-container">
+                <div class="instruction-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Inicie o Quiz</h3>
+                        <p>Clique no botão "Iniciar Quiz" na página principal para começar o desafio de segurança cibernética.</p>
+                    </div>
+                </div>
+                
+                <div class="instruction-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Responda as Perguntas</h3>
+                        <p>Leia cada questão cuidadosamente e selecione a resposta que você considera correta.</p>
+                    </div>
+                </div>
+                
+                <div class="instruction-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Revise Seu Conhecimento</h3>
+                        <p>Após cada resposta, você receberá feedback imediato sobre se acertou ou erro.</p>
+                    </div>
+                </div>
+                
+                <div class="instruction-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Veja Seu Resultado</h3>
+                        <p>Ao final do quiz, você receberá uma pontuação baseada no número de acertos e um resumo do seu desempenho.</p>
+                    </div>
+                </div>
+                
+                <div class="tips-section">
+                    <h3>Dicas Importantes</h3>
+                    
+                    <div class="tip-item">
+                        <div class="tip-icon"><i class="fas fa-lightbulb"></i></div>
+                        <p>Baseie-se no conteúdo aprendido nas seções anteriores do site</p>
+                    </div>
+
+                    
+                    <div class="tip-item">
+                        <div class="tip-icon"><i class="fas fa-redo"></i></div>
+                        <p>Você pode tentar quantas vezes quiser para melhorar sua pontuação</p>
+                    </div>
+                    
+                    <div class="tip-item">
+                        <div class="tip-icon"><i class="fas fa-book"></i></div>
+                        <p>Errar faz parte do aprendizado - preste atenção nas explicações</p>
+                    </div>
+                </div>
+                
+                <div class="action-buttons">
+                    <button class="menu-btn" onclick="window.location.href='CyberQuiz.html'">
+                        <i class="fas fa-arrow-left"></i> Voltar ao Menu
+                    </button>
+                    <button class="menu-btn btn-play" onclick="window.location.href='/dificuldadefacil.html'">
+                        <i class="fas fa-play"></i> Iniciar Quiz
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>Copyright 2025 - Todos os Direitos Reservados</p>
+            <p>Feito por Italo, Caio, Guilherme, Cauã, Wendel</p>
+        </div>
+    </footer>
+
+    <script>
+        // Script do menu mobile (igual ao da index)
+        const menuIcon = document.getElementById("menu-icon");
+        const navLinks = document.getElementById("ulnav");
+
+        menuIcon.addEventListener("click", () => {
+            navLinks.classList.toggle("show");
+        });
+        
+        // Destacar link ativo
+        const currentPage = window.location.pathname.split('/').pop();
+        document.querySelectorAll('.ulnav a').forEach(link => {
+            if (link.getAttribute('href') === currentPage) {
+                link.querySelector('li').classList.add('active');
+            }
+        });
+    </script>
+</body>
+</html>
