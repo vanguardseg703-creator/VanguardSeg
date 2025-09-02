@@ -1,234 +1,234 @@
 *{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
 }
 body{
-    background-image: linear-gradient(to bottom,#0A0065,#341C7B );
-    font-family: "Audiowide", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    background-size: cover;
-    background-repeat: no-repeat;
-    min-height: 100vh;
+  background-image: linear-gradient(to bottom,#0A0065,#341C7B );
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 100vh;
 }
 a{
-    text-decoration: none;
+  text-decoration: none;
 }
 .nav-bar{
-    width: 100%;
-    height: 120px;
-   
+  width: 100%;
+  height: 120px;
+ 
 }
 .navbar-container{
-    width: 80%;
-    height: 100%;
-    margin: auto;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  width: 80%;
+  height: 100%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .ulnav {
-    display: flex;
-    list-style: none;
-    text-transform: uppercase;
-    }
+  display: flex;
+  list-style: none;
+  text-transform: uppercase;
+  }
 
 .menu-icon {
-  display: none;
-  font-size: 28px;
-  cursor: pointer;
+display: none;
+font-size: 28px;
+cursor: pointer;
 }
 .ulnav li{
-    display: flex;
-    color: white;
-    transition: 0.3s;
-    height: 20px;
-    justify-content: center;
-    align-items: center;
-    padding: 10px;
+  display: flex;
+  color: white;
+  transition: 0.3s;
+  height: 20px;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
 
 }
 
 .ulnav a{
-    text-decoration: none;
-    width: 150px;
-    display: inline-block;
-    position: relative;
-    padding: 5px;
-    
+  text-decoration: none;
+  width: 150px;
+  display: inline-block;
+  position: relative;
+  padding: 5px;
+  
 }
 
 .ulnav a::after{
-  background: none repeat scroll 0 0  transparent;
-  bottom: 0;
-  content: "";
-  display: block;
-  height: 2px;
-  left: 50%;
-  position: absolute;
-  background: #fff;
-  transition: width 0.3s ease 0s,left 0.3s ease 0s;
-  width: 0;
+background: none repeat scroll 0 0  transparent;
+bottom: 0;
+content: "";
+display: block;
+height: 2px;
+left: 50%;
+position: absolute;
+background: #fff;
+transition: width 0.3s ease 0s,left 0.3s ease 0s;
+width: 0;
 }
 .ulnav a:hover:after{
-  width: 100%;
-  left: 0;
+width: 100%;
+left: 0;
 
 }
 
 .logo{
-    max-width: 110px;
-    width: 110px;
-    height: 110px;
-    margin-top: 15px;
-    margin-left: 50px;
+  max-width: 110px;
+  width: 110px;
+  height: 110px;
+  margin-top: 15px;
+  margin-left: 50px;
 }
 .nome-logo{
-    color: white;
-    margin-left: 170px;
-    font-size: 25px;
-    font-family: "Audiowide", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    position: absolute;
+  color: white;
+  margin-left: 170px;
+  font-size: 25px;
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  position: absolute;
 }
 
 .showcase{
-    height: 40vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: #eee;
-    z-index: 0;
+  height: 40vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #eee;
+  z-index: 0;
 }
 
 
 .fundo-raio{
-    width:100%;
-    position: absolute;
+  width:100%;
+  position: absolute;
 }
 
 
 
 
 .segurança {
-  position: relative;
-  font-size: 4rem;
-  font-weight: bold;
-  color: white; /* mantém a letra sólida */
+position: relative;
+font-size: 4rem;
+font-weight: bold;
+color: white; /* mantém a letra sólida */
 background-image: linear-gradient(#0A0065,);
-  display: inline-block;
-  overflow: hidden;
+display: inline-block;
+overflow: hidden;
 }
 
 /* Glitch vermelho/rosa */
-.segurança::after {
-  content: attr(data-text);
-  position: absolute;
-  left: 2px;
-  top: 0;
-  color: white; /* mantém a cor da letra */
-  text-shadow: -2px 0 #ff004c;
-  background: linear-gradient(90deg, #ff004c, #ff00ff, #ff9100);
-  clip: rect(0, 900px, 0, 0);
-  animation: glitch1 0.1s infinite linear alternate-reverse;
-  opacity: 0.9;
-  width: 100%;
+.segurança:hover:after {
+content: attr(data-text);
+position: absolute;
+left: 2px;
+top: 0;
+color: white; /* mantém a cor da letra */
+text-shadow: -2px 0 #ff004c;
+background: #0A0065;
+clip: rect(0, 900px, 0, 0);
+animation: glitch1 0.8s infinite linear alternate-reverse;
+opacity: 0.9;
+width: 100%;
 }
 
 /* Glitch azul/ciano */
-.segurança::before {
-  content: attr(data-text);
-  position: absolute;
-  left: -2px;
-  top: 0;
-  color: white; /* mantém a cor da letra */
-  text-shadow: 2px 0 #00f0ff;
-  background: linear-gradient(90deg, #00f0ff, #00ff73, #0066ff);
-  clip: rect(0, 900px, 0, 0);
-  animation: glitch2 0.5s infinite linear alternate-reverse;
-  opacity: 0.9;
-  width: 100%;
+.segurança:hover:before {
+content: attr(data-text);
+position: absolute;
+left: -2px;
+top: 0;
+color: white; /* mantém a cor da letra */
+text-shadow: 2px 0 #00f0ff;
+background: #0A0065;
+clip: rect(0, 900px, 0, 0);
+animation: glitch2 1s infinite linear alternate-reverse;
+opacity: 0.9;
+width: 100%;
 }
 
 @keyframes glitch1 {
-  0%   { clip: rect(10px, 9999px, 60px, 0); transform: translateX(-3px); }
-  20%  { clip: rect(30px, 9999px, 80px, 0); transform: translateX(3px); }
-  40%  { clip: rect(50px, 9999px, 90px, 0); transform: translateX(-2px); }
-  60%  { clip: rect(70px, 9999px, 100px, 0); transform: translateX(2px); }
-  80%  { clip: rect(20px, 9999px, 40px, 0); transform: translateX(-1px); }
-  100% { clip: rect(0, 9999px, 0, 0); transform: translateX(0); }
+0%   { clip: rect(10px, 9999px, 60px, 0); transform: translateX(-3px); }
+20%  { clip: rect(30px, 9999px, 80px, 0); transform: translateX(3px); }
+40%  { clip: rect(50px, 9999px, 90px, 0); transform: translateX(-2px); }
+60%  { clip: rect(70px, 9999px, 100px, 0); transform: translateX(2px); }
+80%  { clip: rect(20px, 9999px, 40px, 0); transform: translateX(-1px); }
+100% { clip: rect(0, 9999px, 0, 0); transform: translateX(0); }
 }
 
 @keyframes glitch2 {
-  0%   { clip: rect(15px, 9999px, 65px, 0); transform: translateX(3px); }
-  25%  { clip: rect(35px, 9999px, 85px, 0); transform: translateX(-2px); }
-  50%  { clip: rect(55px, 9999px, 95px, 0); transform: translateX(2px); }
-  75%  { clip: rect(25px, 9999px, 45px, 0); transform: translateX(-3px); }
-  100% { clip: rect(0, 9999px, 0, 0); transform: translateX(0); }
+0%   { clip: rect(15px, 9999px, 65px, 0); transform: translateX(3px); }
+25%  { clip: rect(35px, 9999px, 85px, 0); transform: translateX(-2px); }
+50%  { clip: rect(55px, 9999px, 95px, 0); transform: translateX(2px); }
+75%  { clip: rect(25px, 9999px, 45px, 0); transform: translateX(-3px); }
+100% { clip: rect(0, 9999px, 0, 0); transform: translateX(0); }
 }
-  
+
 
 
 .segurança2 {
-  position: relative;
-  font-size: 4rem;
-  font-weight: bold;
-  color: white; /* mantém a letra sólida */
+position: relative;
+font-size: 4rem;
+font-weight: bold;
+color: white; /* mantém a letra sólida */
 background-image: linear-gradient(#0A0065,);
-  display: inline-block;
-  overflow: hidden;
-  margin-left: 15px;
+display: inline-block;
+overflow: hidden;
+margin-left: 15px;
 }
 
 /* Glitch vermelho/rosa */
-.segurança2::after {
-  content: attr(data-text);
-  position: absolute;
-  left: 2px;
-  top: 0;
-  color: white; /* mantém a cor da letra */
-  text-shadow: -2px 0 #ff004c;
-  background: linear-gradient(90deg, #ff004c, #ff00ff, #ff9100);
-  clip: rect(0, 900px, 0, 0);
-  animation: glitch1 0.1s infinite linear alternate-reverse;
-  opacity: 0.9;
-  width: 100%;
+.segurança2:hover::after {
+content: attr(data-text);
+position: absolute;
+left: 2px;
+top: 0;
+color: white; /* mantém a cor da letra */
+text-shadow: -2px 0 #ff004c;
+background: #0A0065;
+clip: rect(0, 900px, 0, 0);
+animation: glitch1 0.8s infinite linear alternate-reverse;
+opacity: 0.9;
+width: 100%;
 }
 
 /* Glitch azul/ciano */
-.segurança2::before {
-  content: attr(data-text);
-  position: absolute;
-  left: -2px;
-  top: 0;
-  color: white; /* mantém a cor da letra */
-  text-shadow: 2px 0 #00f0ff;
-  background: linear-gradient(90deg, #00f0ff, #00ff73, #0066ff);
-  clip: rect(0, 900px, 0, 0);
-  animation: glitch2 0.5s infinite linear alternate-reverse;
-  opacity: 0.9;
-  width: 100%;
+.segurança2:hover::before {
+content: attr(data-text);
+position: absolute;
+left: -2px;
+top: 0;
+color: white; /* mantém a cor da letra */
+text-shadow: 2px 0 #00f0ff;
+background: #0A0065;
+clip: rect(0, 900px, 0, 0);
+animation: glitch2 1s infinite linear alternate-reverse;
+opacity: 0.9;
+width: 100%;
 }
 
 @keyframes glitch1 {
-  0%   { clip: rect(10px, 9999px, 60px, 0); transform: translateX(-3px); }
-  20%  { clip: rect(30px, 9999px, 80px, 0); transform: translateX(3px); }
-  40%  { clip: rect(50px, 9999px, 90px, 0); transform: translateX(-2px); }
-  60%  { clip: rect(70px, 9999px, 100px, 0); transform: translateX(2px); }
-  80%  { clip: rect(20px, 9999px, 40px, 0); transform: translateX(-1px); }
-  100% { clip: rect(0, 9999px, 0, 0); transform: translateX(0); }
+0%   { clip: rect(10px, 9999px, 60px, 0); transform: translateX(-3px); }
+20%  { clip: rect(30px, 9999px, 80px, 0); transform: translateX(3px); }
+40%  { clip: rect(50px, 9999px, 90px, 0); transform: translateX(-2px); }
+60%  { clip: rect(70px, 9999px, 100px, 0); transform: translateX(2px); }
+80%  { clip: rect(20px, 9999px, 40px, 0); transform: translateX(-1px); }
+100% { clip: rect(0, 9999px, 0, 0); transform: translateX(0); }
 }
 
 @keyframes glitch2 {
-  0%   { clip: rect(15px, 9999px, 65px, 0); transform: translateX(3px); }
-  25%  { clip: rect(35px, 9999px, 85px, 0); transform: translateX(-2px); }
-  50%  { clip: rect(55px, 9999px, 95px, 0); transform: translateX(2px); }
-  75%  { clip: rect(25px, 9999px, 45px, 0); transform: translateX(-3px); }
-  100% { clip: rect(0, 9999px, 0, 0); transform: translateX(0); }
+0%   { clip: rect(15px, 9999px, 65px, 0); transform: translateX(3px); }
+25%  { clip: rect(35px, 9999px, 85px, 0); transform: translateX(-2px); }
+50%  { clip: rect(55px, 9999px, 95px, 0); transform: translateX(2px); }
+75%  { clip: rect(25px, 9999px, 45px, 0); transform: translateX(-3px); }
+100% { clip: rect(0, 9999px, 0, 0); transform: translateX(0); }
 }
 
 
@@ -237,341 +237,341 @@ background-image: linear-gradient(#0A0065,);
 
 
 .parte-baixo{
-    width: 900px;
-    height: 330px;
-    position: relative;
-    display: flex;
-    justify-content: center;
-    overflow: hidden;
-    background-image: linear-gradient(to top,#1E0173,#15104E);
-    box-shadow: 0px 0px 37.8px #2D22A1; /* Sombra com deslocamento de 5px em ambos os eixos, desfoque de 10px e cor preta semi-transparente */
+  width: 900px;
+  height: 330px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  background-image: linear-gradient(to top,#1E0173,#15104E);
+  box-shadow: 0px 0px 37.8px #2D22A1; /* Sombra com deslocamento de 5px em ambos os eixos, desfoque de 10px e cor preta semi-transparente */
 
 }
 
 
 .proteger{
-    width: 300%;
-    height: 82%;
-    top: -60px;
-    padding: 100px 0 0 30px;
-    transition: transform 0.6s ease-in-out;
+  width: 300%;
+  height: 82%;
+  top: -60px;
+  padding: 100px 0 0 30px;
+  transition: transform 0.6s ease-in-out;
 
 }
 
 .slide1{
-    width: 100%;        
-  color: white;
-  flex-shrink: 0;
+  width: 100%;        
+color: white;
+flex-shrink: 0;
 }
 
 
 .slide2{
-    position: absolute;
-    left: 900px;
-    width: 100%;        
-  color: white;
-  flex-shrink: 0;
+  position: absolute;
+  left: 900px;
+  width: 100%;        
+color: white;
+flex-shrink: 0;
 }
 
 
 .parte-baixo .proteger .slide2 h1{
-    color: white;
-    font-family: "Audiowide", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    position: absolute;
-    font-size: 30px;
-    margin-top: 15px;
-    margin-left: 30px;
+  color: white;
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  position: absolute;
+  font-size: 30px;
+  margin-top: 15px;
+  margin-left: 30px;
 }
 
 .parte-baixo .proteger .slide2 h2{
-    color: white;
-    font-family: "Audiowide", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 14px;
+  color: white;
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
 
-  
+
 }
 .parte-baixo .proteger  .segbasica2{
-    width: 200px;
-    height: 30px;
-    margin-top: -60px;
-    position: absolute;
-    border-radius: 50px;
-    border: solid 5px #220175;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-left: 30px;
+  width: 200px;
+  height: 30px;
+  margin-top: -60px;
+  position: absolute;
+  border-radius: 50px;
+  border: solid 5px #220175;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 30px;
 }
 
 .parte-baixo .proteger .slide2 a button{
-    background-image: linear-gradient(to right, #1E0173, #411d96);
-    width: 147px;
-    height: 51px;
-    border-radius: 35px;
-    border: solid 1px transparent;
-    color: white;
-    font-size: 25px;
-    font-family: "Audiowide", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    position: absolute;
-    margin-top: 120px;
-    position: absolute;
-    left:35px;
+  background-image: linear-gradient(to right, #1E0173, #411d96);
+  width: 147px;
+  height: 51px;
+  border-radius: 35px;
+  border: solid 1px transparent;
+  color: white;
+  font-size: 25px;
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  position: absolute;
+  margin-top: 120px;
+  position: absolute;
+  left:35px;
 }
 
 .parte-baixo .proteger .slide2 p{
-    border-radius: 35px;
-    border: solid 1px transparent;
-    color: white;
-    font-size: 18px;
-    font-family: "Audiowide", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    position: absolute;
-    margin-top: 60px;
-    margin-left: 40px;
-    width: 270px;
+  border-radius: 35px;
+  border: solid 1px transparent;
+  color: white;
+  font-size: 18px;
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  position: absolute;
+  margin-top: 60px;
+  margin-left: 40px;
+  width: 270px;
 }
 
 .parte-baixo .proteger  .slide2 button:hover{
-  background: rgb(29, 0, 75);
-  background: linear-gradient(0deg, rgb(96, 1, 163) 0%, rgb(69, 33, 152) 100%);
-  border: none;
-  cursor: pointer;
-  
+background: rgb(29, 0, 75);
+background: linear-gradient(0deg, rgb(96, 1, 163) 0%, rgb(69, 33, 152) 100%);
+border: none;
+cursor: pointer;
+
 }
 .parte-baixo .proteger .slide2 button:before {
-  height: 0%;
-  width: 2px;
+height: 0%;
+width: 2px;
 }
 
 .imgproteger2{
-    width: 45%;
-    height: 335px;
-    margin-top: -109px;
-    background-image: url(/imagens/imgproteger.png);
-    background-size: cover;
-    background-repeat: no-repeat;
-    float: right;
+  width: 45%;
+  height: 335px;
+  margin-top: -109px;
+  background-image: url(/imagens/imgproteger.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  float: right;
 }
 
 /* Slides 3 */
 
 .slide3{
-    position: absolute;
-    left: 1800px;
-    width: 100%;        
-  color: white;
-  flex-shrink: 0;
+  position: absolute;
+  left: 1800px;
+  width: 100%;        
+color: white;
+flex-shrink: 0;
 }
 
 
 .parte-baixo .proteger .slide3 h1{
-    color: white;
-    font-family: "Audiowide", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    position: absolute;
-    font-size: 30px;
-    margin-top: 15px;
-    margin-left: 30px;
+  color: white;
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  position: absolute;
+  font-size: 30px;
+  margin-top: 15px;
+  margin-left: 30px;
 }
 
 .parte-baixo .proteger .slide3 h2{
-    color: white;
-    font-family: "Audiowide", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 14px;
+  color: white;
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
 
-  
+
 }
 .parte-baixo .proteger  .segbasica3{
-    width: 200px;
-    height: 30px;
-    margin-top: -60px;
-    position: absolute;
-    border-radius: 50px;
-    border: solid 5px #220175;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-left: 30px;
+  width: 200px;
+  height: 30px;
+  margin-top: -60px;
+  position: absolute;
+  border-radius: 50px;
+  border: solid 5px #220175;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 30px;
 }
 
 .parte-baixo .proteger .slide3 a button{
-    background-image: linear-gradient(to right, #1E0173, #411d96);
-    width: 147px;
-    height: 51px;
-    border-radius: 35px;
-    border: solid 1px transparent;
-    color: white;
-    font-size: 25px;
-    font-family: "Audiowide", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    position: absolute;
-    margin-top: 120px;
-    position: absolute;
-    left:35px;
+  background-image: linear-gradient(to right, #1E0173, #411d96);
+  width: 147px;
+  height: 51px;
+  border-radius: 35px;
+  border: solid 1px transparent;
+  color: white;
+  font-size: 25px;
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  position: absolute;
+  margin-top: 120px;
+  position: absolute;
+  left:35px;
 }
 
 .parte-baixo .proteger .slide3 p{
-    border-radius: 35px;
-    border: solid 1px transparent;
-    color: white;
-    font-size: 18px;
-    font-family: "Audiowide", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    position: absolute;
-    margin-top: 60px;
-    margin-left: 40px;
-    width: 270px;
+  border-radius: 35px;
+  border: solid 1px transparent;
+  color: white;
+  font-size: 18px;
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  position: absolute;
+  margin-top: 60px;
+  margin-left: 40px;
+  width: 270px;
 }
 
 .parte-baixo .proteger  .slide3 button:hover{
-  background: rgb(29, 0, 75);
-  background: linear-gradient(0deg, rgb(96, 1, 163) 0%, rgb(69, 33, 152) 100%);
-  border: none;
-  cursor: pointer;
-  
+background: rgb(29, 0, 75);
+background: linear-gradient(0deg, rgb(96, 1, 163) 0%, rgb(69, 33, 152) 100%);
+border: none;
+cursor: pointer;
+
 }
 .parte-baixo .proteger .slide3 button:before {
-  height: 0%;
-  width: 2px;
+height: 0%;
+width: 2px;
 }
 
 .imgproteger3{
-    width: 45%;
-    height: 335px;
-    margin-top: -109px;
-    background-image: url(/imagens/imgproteger.png);
-    background-size: cover;
-    background-repeat: no-repeat;
-    float: right;
+  width: 45%;
+  height: 335px;
+  margin-top: -109px;
+  background-image: url(/imagens/imgproteger.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  float: right;
 }
 
 /* Navegação */
 .navigation {
-  position: absolute;
-  width: 100%;
-  bottom: 55px;
-  display: flex;
-  justify-content: center;
+position: absolute;
+width: 100%;
+bottom: 55px;
+display: flex;
+justify-content: center;
 }
 
 .bar {
-  width: 15px;
-  height: 15px;
-  border: 2px solid #fff;
-  margin: 0 10px;
-  border-radius: 50%;
-  cursor: pointer;
-  transition: background 0.3s;
+width: 15px;
+height: 15px;
+border: 2px solid #fff;
+margin: 0 10px;
+border-radius: 50%;
+cursor: pointer;
+transition: background 0.3s;
 }
 
 .bar.active,
 .bar:hover {
-  background: #fff;
+background: #fff;
 }
 
 
 
 .parte-baixo .proteger h1{
-    color: white;
-    font-family: "Audiowide", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    position: absolute;
-    font-size: 30px;
-    margin-top: 15px;
+  color: white;
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  position: absolute;
+  font-size: 30px;
+  margin-top: 15px;
 }
 
 .parte-baixo .proteger h2{
-    color: white;
-    font-family: "Audiowide", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 14px;
+  color: white;
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
 
-  
+
 }
 .parte-baixo .proteger .segbasica{
-    width: 200px;
-    height: 30px;
-    margin-top: -60px;
-    position: absolute;
-    border-radius: 50px;
-    border: solid 5px #220175;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  width: 200px;
+  height: 30px;
+  margin-top: -60px;
+  position: absolute;
+  border-radius: 50px;
+  border: solid 5px #220175;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .parte-baixo .proteger a button{
-    background-image: linear-gradient(to right, #1E0173, #411d96);
-    width: 147px;
-    height: 51px;
-    border-radius: 35px;
-    border: solid 1px transparent;
-    color: white;
-    font-size: 25px;
-    font-family: "Audiowide", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    position: absolute;
-    margin-top: 120px;
-    position: absolute;
-    left: 40px;
+  background-image: linear-gradient(to right, #1E0173, #411d96);
+  width: 147px;
+  height: 51px;
+  border-radius: 35px;
+  border: solid 1px transparent;
+  color: white;
+  font-size: 25px;
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  position: absolute;
+  margin-top: 120px;
+  position: absolute;
+  left: 40px;
 }
 
 .parte-baixo .proteger  p{
-    border-radius: 35px;
-    border: solid 1px transparent;
-    color: white;
-    font-size: 18px;
-    font-family: "Audiowide", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    position: absolute;
-    margin-top: 60px;
-    margin-left: 0;
-    width: 270px;
+  border-radius: 35px;
+  border: solid 1px transparent;
+  color: white;
+  font-size: 18px;
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  position: absolute;
+  margin-top: 60px;
+  margin-left: 0;
+  width: 270px;
 }
 
 .parte-baixo .proteger button:hover{
-  background: rgb(29, 0, 75);
-  background: linear-gradient(0deg, rgb(96, 1, 163) 0%, rgb(69, 33, 152) 100%);
-  border: none;
-  cursor: pointer;
-  
+background: rgb(29, 0, 75);
+background: linear-gradient(0deg, rgb(96, 1, 163) 0%, rgb(69, 33, 152) 100%);
+border: none;
+cursor: pointer;
+
 }
 .parte-baixo .proteger button:before {
-  height: 0%;
-  width: 2px;
+height: 0%;
+width: 2px;
 }
 
 .imgproteger{
-    width: 45%;
-    height: 335px;
-    margin-top: -109px;
-    background-image: url(/imagens/imgproteger.png);
-    background-size: cover;
-    background-repeat: no-repeat;
-    float: right;
+  width: 45%;
+  height: 335px;
+  margin-top: -109px;
+  background-image: url(/imagens/imgproteger.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  float: right;
 }
 
 footer{
-    margin-top: 110px;
-    color: #eee;
-    padding: 35px;
-    text-align: center;
-    
+  margin-top: 110px;
+  color: #eee;
+  padding: 35px;
+  text-align: center;
+  
 }
 
